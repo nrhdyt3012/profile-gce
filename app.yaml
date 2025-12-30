@@ -1,0 +1,9 @@
+runtime: python39
+
+handlers:
+  - url: /style.css
+    static_files: style.css
+    upload: style.css
+
+  - url: /.*
+    script: auto
